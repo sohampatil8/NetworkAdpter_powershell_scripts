@@ -1,0 +1,8 @@
+﻿Timestamp,Hostname,AdapterName,InterfaceDescription,IPAddress,BytesSent,BytesReceived
+"2026-01-19 16:07:08","L-PG03VRZB","VMware Network Adapter VMnet1","VMware Virtual Ethernet Adapter for VMnet1","192.168.17.1",,
+"2026-01-19 16:07:08","L-PG03VRZB","Ethernet 3","VirtualBox Host-Only Ethernet Adapter","192.168.56.1","0","0"
+"2026-01-19 16:07:08","L-PG03VRZB","Wi-Fi","Intel(R) Wi-Fi 6 AX201 160MHz","192.168.1.163","91213485","1438210181"
+"2026-01-19 16:07:08","L-PG03VRZB","vEthernet (WSL (Hyper-V firewall))","Hyper-V Virtual Ethernet Adapter","172.29.144.1","8730245","0"
+"2026-01-19 16:16:54","L-PG03VRZB","Ethernet 3","VirtualBox Host-Only Ethernet Adapter","192.168.56.1","0","0"
+"2026-01-19 16:16:54","L-PG03VRZB","Wi-Fi","Intel(R) Wi-Fi 6 AX201 160MHz","192.168.1.163","92419471","1439875078"
+"2026-01-19 16:16:54","L-PG03VRZB","vEthernet (WSL (Hyper-V firewall))","Hyper-V Virtual Ethernet Adapter","172.29.144.1","8832868","0"
